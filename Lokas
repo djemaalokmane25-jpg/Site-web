@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Versailles Déco</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0f0f0f;
+    color:white;
+}
+
+/* HEADER */
+header{
+    background:#111;
+    padding:30px;
+    text-align:center;
+    border-bottom:2px solid gold;
+}
+
+header h1{
+    color:gold;
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+header p{
+    color:#ccc;
+}
+
+/* HERO */
+.hero{
+    background:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1200') center/cover;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    font-weight:bold;
+    color:white;
+    text-shadow:0 0 10px black;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:#1b1b1b;
+    border:1px solid #333;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.price{
+    color:gold;
+    font-size:18px;
+    margin:10px 0;
+}
+
+button{
+    background:gold;
+    color:black;
+    border:none;
+    padding:10px;
+    width:100%;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#d4af37;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid #333;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Versailles Déco</h1>
+    <p>Éclairage & Décoration de Luxe</p>
+</header>
+
+<div class="hero">
+    Le Luxe de la Lumière
+</div>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=600">
+        <div class="card-content">
+            <h3>Chandelier Royal</h3>
+            <p class="price">18 000 DA</p>
+            <button onclick="alert('Produit ajouté')">Ajouter au panier</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=600">
+        <div class="card-content">
+            <h3>Lampe Murale Luxe</h3>
+            <p class="price">4 800 DA</p>
+            <button onclick="alert('Produit ajouté')">Ajouter au panier</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600">
+        <div class="card-content">
+            <h3>Éclairage Moderne</h3>
+            <p class="price">9 500 DA</p>
+            <button onclick="alert('Produit ajouté')">Ajouter au panier</button>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Versailles Déco - Tous droits réservés
+</footer>
+
+</body>
+</html>
